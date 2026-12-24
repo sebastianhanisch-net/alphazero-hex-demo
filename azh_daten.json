@@ -1,0 +1,11500 @@
+{
+ "abstimmung": {
+  "eroeffnungen": 100,
+  "sims": 512,
+  "seed": 500,
+  "verlauf": [
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.1,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 47.0,
+    "se": 2.54,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.3,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 40.5,
+    "se": 2.63,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.0,
+     "rave": 0.0125,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 50.5,
+    "se": 2.41,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.0,
+     "rave": 0.2,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 40.5,
+    "se": 2.53,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 1
+    },
+    "punkte": 56.5,
+    "se": 2.72,
+    "uebernommen": true
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "punkte": 50.0,
+    "se": 2.56,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.03,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.0,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "punkte": 54.5,
+    "se": 2.47,
+    "uebernommen": true
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.2,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.03,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "punkte": 45.0,
+    "se": 2.71,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.03,
+     "rave": 0.025,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.03,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "punkte": 50.0,
+    "se": 2.13,
+    "uebernommen": false
+   },
+   {
+    "gegner": "stark",
+    "kandidat": {
+     "c": 0.03,
+     "rave": 0.1,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.03,
+     "rave": 0.05,
+     "bruecke": true,
+     "ausbau": 4
+    },
+    "punkte": 47.0,
+    "se": 2.44,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.35,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 50.5,
+    "se": 3.59,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.7,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 56.0,
+    "se": 3.12,
+    "uebernommen": true
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 1.0,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 31.0,
+    "se": 3.08,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 1.4,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 21.5,
+    "se": 2.95,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 4
+    },
+    "gegen": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 44.5,
+    "se": 3.4,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 12
+    },
+    "gegen": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 53.0,
+    "se": 3.47,
+    "uebernommen": false
+   },
+   {
+    "gegner": "pur",
+    "kandidat": {
+     "c": 0.85,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "gegen": {
+     "c": 0.5,
+     "rave": -1.0,
+     "bruecke": false,
+     "ausbau": 1
+    },
+    "punkte": 42.0,
+    "se": 3.23,
+    "uebernommen": false
+   }
+  ],
+  "stark": {
+   "c": 0.03,
+   "rave": 0.05,
+   "bruecke": true,
+   "ausbau": 4
+  },
+  "pur": {
+   "c": 0.5,
+   "rave": -1.0,
+   "bruecke": false,
+   "ausbau": 1
+  }
+ },
+ "kontrolle": {
+  "zeilen": [
+   {
+    "sims": 128,
+    "punkte_stark": 97.5,
+    "se": 1.1,
+    "partien": 200
+   },
+   {
+    "sims": 512,
+    "punkte_stark": 97.0,
+    "se": 1.19,
+    "partien": 200
+   }
+  ],
+  "klein": {
+   "sims": 128,
+   "eroeffnungen": 4,
+   "punkte": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zuege": [
+    [
+     16,
+     34,
+     25,
+     30,
+     32,
+     19,
+     20,
+     6,
+     10,
+     2,
+     3,
+     28,
+     33,
+     9,
+     7,
+     21,
+     15,
+     31,
+     26,
+     5,
+     4
+    ],
+    [
+     16,
+     34,
+     4,
+     10,
+     9,
+     15,
+     23,
+     14,
+     8,
+     13,
+     5,
+     11,
+     28,
+     12
+    ],
+    [
+     27,
+     18,
+     10,
+     32,
+     25,
+     3,
+     16,
+     21,
+     22,
+     5,
+     4,
+     29,
+     33
+    ],
+    [
+     27,
+     18,
+     25,
+     14,
+     22,
+     10,
+     30,
+     1,
+     11,
+     5,
+     19,
+     13,
+     20,
+     9
+    ],
+    [
+     13,
+     11,
+     25,
+     30,
+     31,
+     24,
+     20,
+     16,
+     2,
+     14,
+     19,
+     6,
+     7
+    ],
+    [
+     13,
+     11,
+     19,
+     25,
+     33,
+     20,
+     22,
+     15,
+     14,
+     2,
+     6,
+     5,
+     24,
+     30,
+     16,
+     10
+    ],
+    [
+     22,
+     25,
+     26,
+     3,
+     10,
+     32,
+     33,
+     16,
+     15,
+     29,
+     21,
+     31,
+     9,
+     6,
+     0,
+     28,
+     27,
+     5,
+     4
+    ],
+    [
+     22,
+     25,
+     16,
+     28,
+     5,
+     32,
+     24,
+     30,
+     26,
+     31,
+     35,
+     19,
+     23,
+     29,
+     18,
+     27
+    ]
+   ]
+  }
+ },
+ "training": [
+  {
+   "seed": 1,
+   "marke": 2500,
+   "partien": 2551,
+   "positionen": 46123,
+   "lernschritte": 272,
+   "runden": 52,
+   "minuten": 1.47,
+   "sekunden_selbstspiel": 80,
+   "sekunden_lernen": 8,
+   "verlust_politik": 3.003,
+   "verlust_wert": 0.727,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "partien": 5005,
+   "positionen": 80663,
+   "lernschritte": 544,
+   "runden": 86,
+   "minuten": 2.42,
+   "sekunden_selbstspiel": 129,
+   "sekunden_lernen": 16,
+   "verlust_politik": 2.698,
+   "verlust_wert": 0.584,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "partien": 10032,
+   "positionen": 151389,
+   "lernschritte": 1096,
+   "runden": 155,
+   "minuten": 4.43,
+   "sekunden_selbstspiel": 234,
+   "sekunden_lernen": 32,
+   "verlust_politik": 2.391,
+   "verlust_wert": 0.396,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "partien": 20012,
+   "positionen": 306591,
+   "lernschritte": 2320,
+   "runden": 308,
+   "minuten": 9.15,
+   "sekunden_selbstspiel": 478,
+   "sekunden_lernen": 71,
+   "verlust_politik": 2.005,
+   "verlust_wert": 0.325,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "partien": 30003,
+   "positionen": 470619,
+   "lernschritte": 3600,
+   "runden": 468,
+   "minuten": 14.86,
+   "sekunden_selbstspiel": 777,
+   "sekunden_lernen": 114,
+   "verlust_politik": 1.565,
+   "verlust_wert": 0.199,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "partien": 2547,
+   "positionen": 47843,
+   "lernschritte": 280,
+   "runden": 54,
+   "minuten": 1.77,
+   "sekunden_selbstspiel": 94,
+   "sekunden_lernen": 12,
+   "verlust_politik": 3.041,
+   "verlust_wert": 0.748,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "partien": 5028,
+   "positionen": 83587,
+   "lernschritte": 560,
+   "runden": 89,
+   "minuten": 2.99,
+   "sekunden_selbstspiel": 156,
+   "sekunden_lernen": 24,
+   "verlust_politik": 2.745,
+   "verlust_wert": 0.611,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "partien": 10070,
+   "positionen": 160443,
+   "lernschritte": 1168,
+   "runden": 165,
+   "minuten": 6.81,
+   "sekunden_selbstspiel": 351,
+   "sekunden_lernen": 57,
+   "verlust_politik": 2.415,
+   "verlust_wert": 0.488,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "partien": 20058,
+   "positionen": 320891,
+   "lernschritte": 2424,
+   "runden": 322,
+   "minuten": 15.14,
+   "sekunden_selbstspiel": 775,
+   "sekunden_lernen": 133,
+   "verlust_politik": 1.903,
+   "verlust_wert": 0.298,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "partien": 30056,
+   "positionen": 489895,
+   "lernschritte": 3752,
+   "runden": 488,
+   "minuten": 22.98,
+   "sekunden_selbstspiel": 1176,
+   "sekunden_lernen": 202,
+   "verlust_politik": 1.545,
+   "verlust_wert": 0.157,
+   "geraet": "NVIDIA GeForce GTX 1650"
+  }
+ ],
+ "ohne_suche": [
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 57.0,
+   "se": 3.33,
+   "partien": 200,
+   "sekunden": 155.9,
+   "halbzuege_mittel": 14.25,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      21,
+      26,
+      27,
+      32,
+      33,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      9,
+      13,
+      8,
+      7,
+      19,
+      11,
+      5,
+      14,
+      20,
+      15,
+      2,
+      1,
+      18,
+      27
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      16,
+      22,
+      25,
+      19,
+      20,
+      15,
+      14,
+      8,
+      9,
+      5,
+      4,
+      3,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      9,
+      13,
+      14,
+      19,
+      8,
+      7,
+      20,
+      1,
+      24,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 80.0,
+   "se": 2.66,
+   "partien": 200,
+   "sekunden": 157.5,
+   "halbzuege_mittel": 14.33,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      25,
+      5,
+      9,
+      3,
+      4,
+      15,
+      14,
+      19,
+      20,
+      6,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      9,
+      13,
+      19,
+      11,
+      5,
+      14,
+      8,
+      7,
+      20,
+      15,
+      2,
+      1,
+      18,
+      27
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      14,
+      16,
+      4,
+      5,
+      22,
+      26,
+      15,
+      17,
+      23,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      9,
+      13,
+      19,
+      14,
+      8,
+      7,
+      20,
+      15,
+      21,
+      22,
+      33,
+      32,
+      2,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 92.0,
+   "se": 1.84,
+   "partien": 200,
+   "sekunden": 156.6,
+   "halbzuege_mittel": 14.21,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      9,
+      13,
+      2,
+      19,
+      7,
+      8,
+      3,
+      12,
+      6,
+      29,
+      5
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      14,
+      15,
+      25,
+      26,
+      5,
+      4,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      9,
+      13,
+      19,
+      14,
+      20,
+      15,
+      8,
+      7,
+      21,
+      22,
+      2,
+      1,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 94.0,
+   "se": 1.63,
+   "partien": 200,
+   "sekunden": 147.0,
+   "halbzuege_mittel": 14.62,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      9,
+      13,
+      19,
+      11,
+      5,
+      14,
+      8,
+      7,
+      20,
+      15,
+      21,
+      28,
+      18,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      14,
+      17,
+      22,
+      23,
+      29,
+      28,
+      3,
+      16,
+      32,
+      5,
+      34,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      14,
+      15,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 97.0,
+   "se": 1.19,
+   "partien": 200,
+   "sekunden": 147.8,
+   "halbzuege_mittel": 14.69,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      14,
+      5,
+      11,
+      15,
+      9,
+      8,
+      13,
+      17,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      14,
+      17,
+      22,
+      23,
+      29,
+      28,
+      3,
+      16,
+      32,
+      34,
+      5,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      14,
+      15,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 29.5,
+   "se": 3.02,
+   "partien": 200,
+   "sekunden": 151.0,
+   "halbzuege_mittel": 14.52,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      15,
+      10,
+      26,
+      21,
+      4,
+      5,
+      25,
+      27,
+      8,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      20,
+      5,
+      19,
+      35,
+      21,
+      27,
+      24,
+      32,
+      10,
+      11
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      8,
+      31,
+      10,
+      9,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      21,
+      22,
+      10,
+      5,
+      11,
+      15,
+      9,
+      14,
+      8,
+      13,
+      7,
+      2,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 77.5,
+   "se": 2.6,
+   "partien": 200,
+   "sekunden": 135.7,
+   "halbzuege_mittel": 14.41,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      21,
+      26,
+      27,
+      32,
+      33,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      9,
+      13,
+      19,
+      11,
+      5,
+      14,
+      8,
+      7,
+      20,
+      15,
+      18,
+      28,
+      1,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      8,
+      9,
+      31,
+      30,
+      10,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      9,
+      13,
+      8,
+      1,
+      7,
+      30,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 89.5,
+   "se": 2.05,
+   "partien": 200,
+   "sekunden": 141.9,
+   "halbzuege_mittel": 14.63,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      14,
+      5,
+      11,
+      15,
+      9,
+      8,
+      13,
+      17,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      8,
+      9,
+      31,
+      30,
+      10,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      14,
+      15,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 92.5,
+   "se": 1.79,
+   "partien": 200,
+   "sekunden": 132.1,
+   "halbzuege_mittel": 14.71,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      14,
+      5,
+      11,
+      15,
+      9,
+      8,
+      13,
+      17,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      8,
+      9,
+      31,
+      30,
+      10,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      14,
+      15,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "pur",
+   "punkte": 94.0,
+   "se": 1.63,
+   "partien": 200,
+   "sekunden": 130.5,
+   "halbzuege_mittel": 15.0,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      4,
+      5,
+      19,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      22,
+      10,
+      33,
+      14,
+      5,
+      11,
+      15,
+      9,
+      8,
+      13,
+      17,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      8,
+      9,
+      31,
+      30,
+      10,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      25,
+      14,
+      15,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 10.5,
+   "se": 2.05,
+   "partien": 200,
+   "sekunden": 271.4,
+   "halbzuege_mittel": 16.18,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      22,
+      27,
+      28,
+      33,
+      5,
+      25,
+      26,
+      20,
+      32,
+      12,
+      4,
+      0,
+      29,
+      35,
+      11,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      25,
+      27,
+      22,
+      21,
+      15,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      16,
+      22,
+      25,
+      14,
+      20,
+      15,
+      4,
+      8,
+      19,
+      13,
+      17,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      10,
+      8,
+      9,
+      14,
+      25,
+      20,
+      26,
+      21,
+      24,
+      13,
+      32,
+      33,
+      16,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 22.0,
+   "se": 2.49,
+   "partien": 200,
+   "sekunden": 268.0,
+   "halbzuege_mittel": 16.12,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      25,
+      14,
+      10,
+      21,
+      22,
+      27,
+      28,
+      33,
+      5,
+      13,
+      29,
+      35,
+      26,
+      0,
+      32,
+      30,
+      20,
+      15,
+      19,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      22,
+      21,
+      27,
+      26,
+      15,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      2,
+      3,
+      26,
+      25,
+      7,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      10,
+      8,
+      21,
+      20,
+      14,
+      9,
+      26,
+      25,
+      31,
+      30,
+      19,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 36.5,
+   "se": 2.55,
+   "partien": 200,
+   "sekunden": 307.1,
+   "halbzuege_mittel": 17.64,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      25,
+      14,
+      22,
+      27,
+      20,
+      15,
+      18,
+      7,
+      12,
+      0,
+      28,
+      33,
+      5,
+      8,
+      29,
+      35,
+      6,
+      1
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      3,
+      7,
+      2,
+      1,
+      13,
+      8,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      2,
+      3,
+      26,
+      25,
+      7,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      26,
+      25,
+      14,
+      11,
+      22,
+      13,
+      19,
+      2,
+      4,
+      5,
+      17,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 53.0,
+   "se": 2.11,
+   "partien": 200,
+   "sekunden": 315.5,
+   "halbzuege_mittel": 18.29,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      25,
+      14,
+      22,
+      27,
+      28,
+      33,
+      20,
+      15,
+      5,
+      19,
+      29,
+      35,
+      26,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      25,
+      27,
+      10,
+      11,
+      22,
+      21,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      2,
+      3,
+      26,
+      25,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      22,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 59.5,
+   "se": 2.43,
+   "partien": 200,
+   "sekunden": 299.3,
+   "halbzuege_mittel": 18.59,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      1,
+      7,
+      2,
+      8,
+      3,
+      9,
+      28,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      21,
+      20,
+      15,
+      13,
+      31,
+      27,
+      22,
+      26,
+      14,
+      19,
+      2,
+      6,
+      7,
+      12,
+      8,
+      18,
+      17,
+      4,
+      1,
+      0,
+      24,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      2,
+      3,
+      26,
+      25,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 5.5,
+   "se": 1.57,
+   "partien": 200,
+   "sekunden": 261.7,
+   "halbzuege_mittel": 15.76,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      5,
+      31,
+      9,
+      14,
+      8,
+      10,
+      4,
+      13,
+      7,
+      19,
+      6
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      20,
+      27,
+      21,
+      22,
+      19,
+      29,
+      24,
+      11,
+      28,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      26,
+      4,
+      14,
+      8,
+      32,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      22,
+      9,
+      31,
+      30,
+      23,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 21.5,
+   "se": 2.59,
+   "partien": 200,
+   "sekunden": 257.1,
+   "halbzuege_mittel": 16.79,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      22,
+      27,
+      28,
+      33,
+      29,
+      35,
+      5,
+      25,
+      26,
+      20,
+      32,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      21,
+      20,
+      31,
+      32,
+      10,
+      9,
+      15,
+      14,
+      11,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      22,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 38.5,
+   "se": 2.45,
+   "partien": 200,
+   "sekunden": 270.5,
+   "halbzuege_mittel": 17.86,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      31,
+      27,
+      22,
+      26,
+      15,
+      14,
+      33,
+      32,
+      9,
+      8,
+      0,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      21,
+      20,
+      14,
+      15,
+      31,
+      32,
+      10,
+      11
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 51.0,
+   "se": 2.25,
+   "partien": 200,
+   "sekunden": 242.5,
+   "halbzuege_mittel": 18.36,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      1,
+      7,
+      2,
+      8,
+      3,
+      4,
+      9,
+      6,
+      0,
+      22,
+      27,
+      26,
+      15,
+      14,
+      28,
+      32,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      20,
+      21,
+      10,
+      11,
+      32,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      31,
+      26,
+      4,
+      8,
+      32,
+      33,
+      14,
+      9,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 1,
+   "sims_uct": 1000,
+   "gegner": "stark",
+   "punkte": 57.0,
+   "se": 2.36,
+   "partien": 200,
+   "sekunden": 228.0,
+   "halbzuege_mittel": 18.34,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      31,
+      27,
+      22,
+      26,
+      15,
+      14,
+      33,
+      32,
+      9,
+      8,
+      0,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      20,
+      21,
+      32,
+      31,
+      10,
+      11
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  }
+ ],
+ "zeiten": [
+  {
+   "verfahren": "netz",
+   "sims": 32,
+   "median_s": 0.0173,
+   "max_s": 0.0208,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "netz",
+   "sims": 128,
+   "median_s": 0.0765,
+   "max_s": 0.1112,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "netz",
+   "sims": 512,
+   "median_s": 0.3344,
+   "max_s": 0.5775,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 32,
+   "median_s": 0.0036,
+   "max_s": 0.0052,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 128,
+   "median_s": 0.0156,
+   "max_s": 0.0223,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_stark",
+   "sims": 512,
+   "median_s": 0.0664,
+   "max_s": 0.0926,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_pur",
+   "sims": 32,
+   "median_s": 0.0024,
+   "max_s": 0.0034,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_pur",
+   "sims": 128,
+   "median_s": 0.0091,
+   "max_s": 0.0119,
+   "stellungen": 30
+  },
+  {
+   "verfahren": "uct_pur",
+   "sims": 512,
+   "median_s": 0.0398,
+   "max_s": 0.0519,
+   "stellungen": 30
+  }
+ ],
+ "faktor": [
+  {
+   "sims": 32,
+   "sims_uct": 190,
+   "netz_s": 0.0217,
+   "uct_s": 0.0215,
+   "stellungen": 30
+  },
+  {
+   "sims": 128,
+   "sims_uct": 630,
+   "netz_s": 0.0831,
+   "uct_s": 0.0819,
+   "stellungen": 30
+  },
+  {
+   "sims": 512,
+   "sims_uct": 2100,
+   "netz_s": 0.3304,
+   "uct_s": 0.3148,
+   "stellungen": 30
+  }
+ ],
+ "partien": [
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "sekunden": 22.0,
+   "halbzuege_mittel": 13.26,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      21,
+      8,
+      27,
+      30,
+      32,
+      12,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      11,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      16,
+      31,
+      21,
+      23,
+      4,
+      6,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      10,
+      30,
+      9,
+      20,
+      14,
+      7,
+      13,
+      25,
+      5
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "sekunden": 88.3,
+   "halbzuege_mittel": 13.64,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      25,
+      9,
+      32,
+      18,
+      33,
+      24,
+      30,
+      4,
+      26,
+      15,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      2,
+      5,
+      26,
+      16,
+      3,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      4,
+      14,
+      8,
+      26,
+      5,
+      22,
+      9,
+      1,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "sekunden": 437.4,
+   "halbzuege_mittel": 14.23,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      32,
+      25,
+      21,
+      19,
+      15,
+      14,
+      11,
+      30,
+      9,
+      8,
+      10,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      19,
+      5,
+      33,
+      26,
+      32,
+      24,
+      18,
+      35,
+      31,
+      25,
+      29,
+      21,
+      28,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      15,
+      14,
+      25,
+      26,
+      9,
+      8,
+      3,
+      2,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 21.3,
+   "halbzuege_mittel": 13.29,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      21,
+      8,
+      27,
+      30,
+      32,
+      12,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      3,
+      24,
+      7,
+      18,
+      9,
+      32,
+      5,
+      12,
+      6,
+      8,
+      2
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      16,
+      31,
+      21,
+      23,
+      33,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 76.1,
+   "halbzuege_mittel": 13.54,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      6,
+      20,
+      28,
+      31,
+      3,
+      4,
+      11,
+      15
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      27,
+      25,
+      19,
+      7,
+      10,
+      22,
+      15,
+      18,
+      24,
+      28,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      2,
+      16,
+      4,
+      5,
+      8,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      10,
+      33,
+      15,
+      11,
+      5,
+      25,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "sekunden": 418.8,
+   "halbzuege_mittel": 14.31,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      10,
+      0,
+      14,
+      13,
+      19,
+      24,
+      18,
+      5,
+      11,
+      9,
+      15
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      25,
+      26,
+      5,
+      4,
+      32,
+      15,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "sekunden": 23.2,
+   "halbzuege_mittel": 13.34,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      5,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      9,
+      16,
+      32,
+      33,
+      24,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 78.8,
+   "halbzuege_mittel": 13.82,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      27,
+      25,
+      19,
+      7,
+      21,
+      18,
+      24,
+      35,
+      22,
+      26,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      2,
+      16,
+      4,
+      5,
+      8,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      10,
+      33,
+      15,
+      11,
+      5,
+      25,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "sekunden": 426.5,
+   "halbzuege_mittel": 14.53,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      14,
+      6,
+      10,
+      5,
+      11,
+      2,
+      19,
+      18,
+      24,
+      12,
+      15
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      25,
+      26,
+      5,
+      4,
+      32,
+      15,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      21,
+      5,
+      22,
+      17,
+      23,
+      20,
+      15,
+      14,
+      2,
+      9,
+      3,
+      4,
+      31,
+      26,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 23.2,
+   "halbzuege_mittel": 13.2,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      11,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      9,
+      16,
+      32,
+      33,
+      24,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 73.0,
+   "halbzuege_mittel": 13.7,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      6,
+      20,
+      28,
+      31,
+      3,
+      21,
+      9,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      8,
+      12,
+      10,
+      24,
+      9,
+      6,
+      13,
+      5,
+      11,
+      18,
+      30,
+      0,
+      25,
+      19,
+      26,
+      27,
+      21,
+      15,
+      22,
+      3,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      2,
+      16,
+      4,
+      5,
+      8,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      10,
+      33,
+      15,
+      11,
+      5,
+      25,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 99.0,
+   "se": 0.7,
+   "partien": 200,
+   "sekunden": 487.8,
+   "halbzuege_mittel": 14.48,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      14,
+      6,
+      20,
+      5,
+      27,
+      19,
+      13,
+      0,
+      18,
+      7,
+      21,
+      33,
+      22,
+      9,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      25,
+      26,
+      5,
+      4,
+      32,
+      15,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 24.7,
+   "halbzuege_mittel": 13.15,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      11,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      9,
+      16,
+      32,
+      33,
+      24,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 72.6,
+   "halbzuege_mittel": 13.6,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      6,
+      20,
+      28,
+      14,
+      30,
+      31,
+      9,
+      15,
+      8,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      10,
+      19,
+      25,
+      32,
+      21,
+      24,
+      30,
+      3,
+      22,
+      28,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      19,
+      21,
+      2,
+      16,
+      4,
+      5,
+      8,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      10,
+      33,
+      15,
+      11,
+      5,
+      25,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "sekunden": 405.1,
+   "halbzuege_mittel": 14.46,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      8,
+      10,
+      21,
+      33,
+      22,
+      4,
+      20,
+      14,
+      19,
+      27,
+      24,
+      28,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      25,
+      26,
+      5,
+      4,
+      32,
+      15,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 25.6,
+   "halbzuege_mittel": 13.22,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      17,
+      26,
+      14,
+      15,
+      5,
+      9,
+      12,
+      4,
+      3,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      21,
+      32,
+      20,
+      23,
+      22,
+      30,
+      19,
+      28,
+      17,
+      0,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      30,
+      21,
+      14,
+      9,
+      6,
+      32,
+      13,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      14,
+      26,
+      16,
+      22,
+      17,
+      20,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "sekunden": 96.8,
+   "halbzuege_mittel": 13.66,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      12,
+      26,
+      5,
+      14,
+      0,
+      9,
+      6,
+      3,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      27,
+      25,
+      19,
+      7,
+      21,
+      18,
+      24,
+      35,
+      22,
+      26,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      14,
+      9,
+      32,
+      26,
+      3,
+      4,
+      10,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      3,
+      10,
+      4,
+      17,
+      5,
+      23,
+      8,
+      22,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 92.5,
+   "se": 1.79,
+   "partien": 200,
+   "sekunden": 436.7,
+   "halbzuege_mittel": 14.06,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      15,
+      10,
+      26,
+      27,
+      22,
+      21,
+      4,
+      5,
+      12,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      25,
+      17,
+      24,
+      23,
+      10,
+      22,
+      15,
+      5,
+      11,
+      20,
+      14,
+      19,
+      13,
+      0,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      26,
+      25,
+      30,
+      31,
+      10,
+      3,
+      9,
+      11,
+      16,
+      17,
+      22,
+      23,
+      29,
+      28,
+      7,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      9,
+      8,
+      14,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 22.1,
+   "halbzuege_mittel": 13.31,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      21,
+      8,
+      27,
+      30,
+      4,
+      3,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      3,
+      24,
+      8,
+      33,
+      9,
+      13,
+      7,
+      5,
+      11,
+      30,
+      12
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      30,
+      21,
+      14,
+      9,
+      6,
+      4,
+      7,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "sekunden": 86.9,
+   "halbzuege_mittel": 13.55,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      27,
+      25,
+      19,
+      7,
+      24,
+      21,
+      26,
+      28,
+      22,
+      23,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      14,
+      9,
+      32,
+      26,
+      3,
+      4,
+      10,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      4,
+      14,
+      8,
+      26,
+      10,
+      3,
+      9,
+      7,
+      13,
+      30,
+      5
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 99.5,
+   "se": 0.5,
+   "partien": 200,
+   "sekunden": 393.9,
+   "halbzuege_mittel": 14.27,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      14,
+      6,
+      10,
+      5,
+      11,
+      2,
+      15,
+      13,
+      19,
+      12,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      15,
+      14,
+      25,
+      9,
+      5,
+      26,
+      0,
+      3,
+      11,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 21.5,
+   "halbzuege_mittel": 13.15,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      15,
+      8,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      11,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      30,
+      21,
+      14,
+      9,
+      6,
+      4,
+      7,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 84.4,
+   "halbzuege_mittel": 13.6,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      21,
+      8,
+      22,
+      19,
+      25,
+      3,
+      24,
+      30,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      14,
+      9,
+      32,
+      26,
+      3,
+      4,
+      10,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      15,
+      5,
+      16,
+      3,
+      19,
+      11,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "sekunden": 389.5,
+   "halbzuege_mittel": 14.2,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      15,
+      5,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      14,
+      6,
+      10,
+      5,
+      11,
+      2,
+      15,
+      13,
+      19,
+      12,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      15,
+      14,
+      25,
+      26,
+      9,
+      8,
+      3,
+      2,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 18.5,
+   "halbzuege_mittel": 13.12,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      8,
+      6,
+      22,
+      9,
+      20,
+      30,
+      19,
+      11,
+      21,
+      18,
+      24,
+      26,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      30,
+      21,
+      14,
+      9,
+      6,
+      4,
+      7,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 80.5,
+   "halbzuege_mittel": 13.54,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      21,
+      8,
+      19,
+      6,
+      22,
+      35,
+      18,
+      1,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      14,
+      9,
+      32,
+      25,
+      33,
+      31,
+      7,
+      26,
+      4,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      15,
+      5,
+      16,
+      3,
+      11,
+      29,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 98.5,
+   "se": 0.86,
+   "partien": 200,
+   "sekunden": 355.0,
+   "halbzuege_mittel": 14.37,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      5
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      10,
+      0,
+      14,
+      13,
+      19,
+      24,
+      18,
+      5,
+      11,
+      9,
+      15
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      8,
+      23,
+      26,
+      31,
+      14,
+      33,
+      32,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 14.9,
+   "halbzuege_mittel": 13.08,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      19,
+      27,
+      33,
+      32,
+      1,
+      21,
+      12,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      14,
+      20,
+      21,
+      15,
+      25,
+      19,
+      9,
+      11,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      30,
+      21,
+      14,
+      9,
+      6,
+      4,
+      7,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      21,
+      15,
+      11,
+      5,
+      4,
+      10,
+      32,
+      14,
+      13,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 81.5,
+   "halbzuege_mittel": 13.53,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      20,
+      21,
+      15,
+      32,
+      11,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      14,
+      20,
+      13,
+      27,
+      25,
+      19,
+      7,
+      21,
+      18,
+      24,
+      35,
+      22,
+      26,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      14,
+      9,
+      32,
+      25,
+      33,
+      31,
+      7,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      26,
+      15,
+      5,
+      16,
+      3,
+      11,
+      29,
+      19
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "pur",
+   "punkte": 100.0,
+   "se": 0.0,
+   "partien": 200,
+   "sekunden": 313.8,
+   "halbzuege_mittel": 14.29,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      30,
+      27,
+      33,
+      32,
+      23,
+      21,
+      11,
+      15,
+      5,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      30,
+      10,
+      0,
+      14,
+      13,
+      19,
+      24,
+      18,
+      5,
+      11,
+      9,
+      15
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      8,
+      23,
+      26,
+      31,
+      14,
+      33,
+      32,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      16,
+      10,
+      11,
+      5,
+      24,
+      14,
+      2,
+      9,
+      26,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 82.5,
+   "se": 2.5,
+   "partien": 200,
+   "sekunden": 28.1,
+   "halbzuege_mittel": 14.9,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      32,
+      21,
+      25,
+      19,
+      22,
+      27,
+      20,
+      15,
+      14,
+      8,
+      9,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      11,
+      1,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      25,
+      20,
+      19,
+      33,
+      13,
+      1,
+      8,
+      9,
+      30,
+      6,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      10,
+      25,
+      9,
+      14,
+      8,
+      12,
+      13,
+      17,
+      5
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 62.5,
+   "se": 2.79,
+   "partien": 200,
+   "sekunden": 128.6,
+   "halbzuege_mittel": 16.16,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      31,
+      17,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      30,
+      27,
+      32,
+      33,
+      3,
+      7,
+      2,
+      1,
+      31,
+      23,
+      9,
+      22,
+      8,
+      13,
+      12,
+      15
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      15,
+      14,
+      9,
+      8,
+      7,
+      31,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      31,
+      26,
+      4,
+      8,
+      3,
+      2,
+      32,
+      33,
+      14,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 45.0,
+   "se": 2.8,
+   "partien": 200,
+   "sekunden": 720.1,
+   "halbzuege_mittel": 18.52,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      31,
+      32,
+      9,
+      8,
+      13,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      32,
+      25,
+      28,
+      20,
+      14,
+      21,
+      15,
+      11,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      15,
+      4,
+      9,
+      3,
+      5,
+      10,
+      11,
+      16,
+      8,
+      2,
+      17,
+      22,
+      23,
+      28,
+      29,
+      13,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      3,
+      7,
+      25,
+      21,
+      32,
+      34,
+      33,
+      28,
+      5,
+      6,
+      2,
+      14,
+      1,
+      0
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 91.0,
+   "se": 1.93,
+   "partien": 200,
+   "sekunden": 25.9,
+   "halbzuege_mittel": 14.05,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      25,
+      30,
+      31,
+      12,
+      21,
+      9,
+      20
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      30,
+      31,
+      17,
+      14,
+      7,
+      8,
+      5,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      25,
+      16,
+      22,
+      12,
+      24,
+      9,
+      20,
+      11,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 74.5,
+   "se": 2.71,
+   "partien": 200,
+   "sekunden": 103.3,
+   "halbzuege_mittel": 15.76,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      25,
+      27,
+      3,
+      7,
+      32,
+      33,
+      15,
+      20,
+      4,
+      24,
+      26,
+      22,
+      19,
+      29,
+      2,
+      1,
+      18,
+      8
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      15,
+      14,
+      9,
+      8,
+      7,
+      2,
+      6,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      17,
+      22,
+      9,
+      3,
+      8,
+      2,
+      23,
+      11,
+      7,
+      1,
+      12,
+      6
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 59.0,
+   "se": 2.4,
+   "partien": 200,
+   "sekunden": 752.4,
+   "halbzuege_mittel": 18.6,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      14,
+      25,
+      26,
+      20,
+      22,
+      27,
+      28,
+      33,
+      24,
+      30,
+      18,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      2,
+      3,
+      33,
+      26,
+      31,
+      32,
+      21,
+      20,
+      14,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 96.5,
+   "se": 1.28,
+   "partien": 200,
+   "sekunden": 26.9,
+   "halbzuege_mittel": 14.03,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      25,
+      30,
+      31,
+      12,
+      21,
+      9,
+      27,
+      15,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      5
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      30,
+      31,
+      17,
+      14,
+      7,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      25,
+      16,
+      22,
+      12,
+      20,
+      9,
+      24,
+      11,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 83.5,
+   "se": 2.36,
+   "partien": 200,
+   "sekunden": 104.1,
+   "halbzuege_mittel": 16.05,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      2,
+      18,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      20,
+      15,
+      13,
+      9,
+      32,
+      33,
+      3,
+      4,
+      27,
+      28,
+      22,
+      26,
+      31,
+      30,
+      25,
+      24,
+      19,
+      12,
+      18,
+      6,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      15,
+      14,
+      9,
+      8,
+      7,
+      2,
+      6,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      19,
+      9,
+      22,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 69.0,
+   "se": 2.44,
+   "partien": 200,
+   "sekunden": 649.3,
+   "halbzuege_mittel": 18.01,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      13,
+      21,
+      10,
+      11,
+      15,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      2,
+      3,
+      14,
+      9,
+      26,
+      25,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 96.0,
+   "se": 1.36,
+   "partien": 200,
+   "sekunden": 27.0,
+   "halbzuege_mittel": 14.1,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      25,
+      30,
+      31,
+      12,
+      20,
+      9,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      30,
+      31,
+      17,
+      14,
+      7,
+      9,
+      5,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      25,
+      16,
+      22,
+      12,
+      20,
+      9,
+      24,
+      11,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 84.0,
+   "se": 2.34,
+   "partien": 200,
+   "sekunden": 103.5,
+   "halbzuege_mittel": 16.03,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      32,
+      25,
+      33,
+      19,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      15,
+      14,
+      9,
+      8,
+      7,
+      2,
+      6,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      17,
+      11,
+      8,
+      14,
+      9,
+      3,
+      7,
+      2,
+      1,
+      26,
+      25,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 73.5,
+   "se": 2.51,
+   "partien": 200,
+   "sekunden": 722.9,
+   "halbzuege_mittel": 18.3,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      30,
+      31,
+      8,
+      7,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      14,
+      25,
+      26,
+      20,
+      22,
+      27,
+      28,
+      33,
+      24,
+      30,
+      18,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      14,
+      9,
+      3,
+      2,
+      31,
+      26,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 96.0,
+   "se": 1.36,
+   "partien": 200,
+   "sekunden": 28.2,
+   "halbzuege_mittel": 14.22,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      25,
+      30,
+      31,
+      12,
+      20,
+      9,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      30,
+      31,
+      17,
+      14,
+      7,
+      9,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      20,
+      19,
+      8,
+      4,
+      14,
+      7,
+      13,
+      22,
+      16,
+      2,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 81.5,
+   "se": 2.43,
+   "partien": 200,
+   "sekunden": 106.0,
+   "halbzuege_mittel": 16.0,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      32,
+      25,
+      30,
+      31,
+      20,
+      19
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      26,
+      25,
+      15,
+      14,
+      9,
+      8,
+      7,
+      2,
+      6,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 73.5,
+   "se": 2.51,
+   "partien": 200,
+   "sekunden": 701.9,
+   "halbzuege_mittel": 18.16,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      30,
+      31,
+      8,
+      7,
+      15,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      21,
+      22,
+      27,
+      33,
+      28,
+      25,
+      14,
+      15,
+      20,
+      29,
+      23,
+      19,
+      13,
+      2,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 73.0,
+   "se": 3.13,
+   "partien": 200,
+   "sekunden": 33.0,
+   "halbzuege_mittel": 15.09,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      15,
+      14,
+      8,
+      9,
+      12,
+      31,
+      7,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      21,
+      23,
+      22,
+      17,
+      33,
+      28,
+      29,
+      7,
+      32,
+      26,
+      31,
+      30,
+      20,
+      25,
+      13,
+      5,
+      0,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      9,
+      10,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      20,
+      19,
+      25,
+      24,
+      13,
+      14,
+      22,
+      9,
+      17,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 58.0,
+   "se": 3.23,
+   "partien": 200,
+   "sekunden": 115.4,
+   "halbzuege_mittel": 15.79,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      4,
+      15,
+      5,
+      7,
+      13,
+      8,
+      11,
+      14,
+      30,
+      31,
+      0,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      5,
+      32,
+      15,
+      4,
+      10,
+      8,
+      14,
+      19,
+      13,
+      1,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      3,
+      4,
+      21,
+      17,
+      20,
+      22,
+      10,
+      16,
+      9,
+      14,
+      8,
+      13,
+      7,
+      6,
+      12,
+      2,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 40.5,
+   "se": 2.99,
+   "partien": 200,
+   "sekunden": 691.7,
+   "halbzuege_mittel": 18.11,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      5,
+      14,
+      8,
+      9,
+      4,
+      3,
+      12,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      32,
+      30,
+      35,
+      22,
+      31,
+      25,
+      24,
+      1,
+      19,
+      18,
+      27,
+      21,
+      28,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      32,
+      20,
+      5,
+      33,
+      21,
+      26
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 92.5,
+   "se": 1.93,
+   "partien": 200,
+   "sekunden": 28.1,
+   "halbzuege_mittel": 14.21,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      25,
+      30,
+      31,
+      12,
+      21,
+      9,
+      26
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      9,
+      10,
+      13,
+      4,
+      8,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      3,
+      9,
+      5,
+      21,
+      16,
+      22,
+      20,
+      10,
+      14,
+      8,
+      11,
+      26,
+      25,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 75.5,
+   "se": 2.61,
+   "partien": 200,
+   "sekunden": 117.5,
+   "halbzuege_mittel": 15.63,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      3,
+      18,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      32,
+      33,
+      27,
+      25,
+      19,
+      9,
+      20,
+      15,
+      26,
+      28,
+      22,
+      18,
+      24,
+      2,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      16,
+      3,
+      10,
+      33,
+      25,
+      20,
+      26,
+      19,
+      5,
+      22,
+      21,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 57.0,
+   "se": 2.46,
+   "partien": 200,
+   "sekunden": 632.2,
+   "halbzuege_mittel": 18.24,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      32,
+      25,
+      14,
+      20,
+      15,
+      21,
+      10,
+      11,
+      22,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      10,
+      21,
+      15,
+      26,
+      25,
+      4,
+      5,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      21,
+      33,
+      25,
+      20,
+      26,
+      31,
+      30,
+      4,
+      8,
+      28,
+      2,
+      24,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 94.5,
+   "se": 1.57,
+   "partien": 200,
+   "sekunden": 24.0,
+   "halbzuege_mittel": 14.18,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      18,
+      31,
+      0,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      9,
+      10,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      25,
+      16,
+      22,
+      12,
+      20,
+      9,
+      24,
+      11,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 80.0,
+   "se": 2.46,
+   "partien": 200,
+   "sekunden": 113.5,
+   "halbzuege_mittel": 15.45,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      3,
+      18,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      32,
+      25,
+      20,
+      9,
+      8,
+      26,
+      31,
+      30,
+      3,
+      4,
+      10,
+      15
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      13,
+      31,
+      7,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      16,
+      22,
+      8,
+      20,
+      21,
+      33,
+      26,
+      31,
+      30,
+      25,
+      28,
+      34,
+      29,
+      35,
+      2,
+      24
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 68.0,
+   "se": 2.71,
+   "partien": 200,
+   "sekunden": 596.9,
+   "halbzuege_mittel": 18.09,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      14,
+      25,
+      26,
+      20,
+      22,
+      27,
+      28,
+      33,
+      24,
+      30,
+      18,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      14,
+      15,
+      4,
+      9,
+      3,
+      5,
+      10,
+      11,
+      16,
+      17,
+      22,
+      23,
+      28,
+      29,
+      19,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      33,
+      9,
+      31,
+      32,
+      21,
+      17,
+      22,
+      20,
+      26,
+      23,
+      16,
+      11,
+      28,
+      29,
+      5,
+      10,
+      34,
+      35,
+      25,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 96.0,
+   "se": 1.36,
+   "partien": 200,
+   "sekunden": 23.5,
+   "halbzuege_mittel": 14.07,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      18,
+      31,
+      0,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      9,
+      10,
+      13,
+      4,
+      8,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      20,
+      19,
+      8,
+      4,
+      14,
+      7,
+      13,
+      22,
+      16,
+      2,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 84.5,
+   "se": 2.32,
+   "partien": 200,
+   "sekunden": 107.0,
+   "halbzuege_mittel": 15.51,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      3,
+      18,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      31,
+      27,
+      10,
+      15,
+      9,
+      8,
+      14,
+      11,
+      5,
+      13,
+      19,
+      26,
+      18
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 75.5,
+   "se": 2.51,
+   "partien": 200,
+   "sekunden": 571.1,
+   "halbzuege_mittel": 18.11,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      14,
+      25,
+      26,
+      20,
+      22,
+      27,
+      28,
+      33,
+      24,
+      30,
+      18,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 32,
+   "gegner": "stark",
+   "punkte": 96.0,
+   "se": 1.36,
+   "partien": 200,
+   "sekunden": 19.7,
+   "halbzuege_mittel": 14.03,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      4,
+      5,
+      33,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      18,
+      31,
+      0,
+      22,
+      32,
+      27
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      27,
+      10,
+      8,
+      14,
+      13,
+      19,
+      29,
+      15,
+      30,
+      18,
+      1,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      9,
+      10,
+      13,
+      14,
+      7,
+      31,
+      5,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      30,
+      20,
+      19,
+      8,
+      4,
+      14,
+      7,
+      13,
+      22,
+      16,
+      2,
+      17
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 128,
+   "gegner": "stark",
+   "punkte": 83.0,
+   "se": 2.38,
+   "partien": 200,
+   "sekunden": 110.2,
+   "halbzuege_mittel": 15.5,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      7,
+      3,
+      18,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      20,
+      15,
+      32,
+      27,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      33,
+      25,
+      19,
+      26,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      13,
+      31,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 512,
+   "gegner": "stark",
+   "punkte": 75.0,
+   "se": 2.51,
+   "partien": 200,
+   "sekunden": 489.3,
+   "halbzuege_mittel": 17.42,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      14,
+      25,
+      26,
+      20,
+      22,
+      27,
+      28,
+      33,
+      24,
+      30,
+      18,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  }
+ ],
+ "zeitgleich": [
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 40.0,
+   "se": 2.75,
+   "partien": 200,
+   "sekunden": 84.0,
+   "halbzuege_mittel": 16.24,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      25,
+      27,
+      9,
+      8,
+      20,
+      15,
+      3,
+      2,
+      24,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      25,
+      14,
+      17,
+      22,
+      23,
+      28,
+      29,
+      4,
+      5,
+      34,
+      11,
+      35,
+      15,
+      20,
+      19,
+      13
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      22,
+      9,
+      23,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 34.0,
+   "se": 2.74,
+   "partien": 200,
+   "sekunden": 350.0,
+   "halbzuege_mittel": 17.72,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      19,
+      21,
+      32,
+      31,
+      10,
+      11
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      31,
+      26,
+      4,
+      8,
+      3,
+      2,
+      32,
+      33,
+      14,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 28.5,
+   "se": 2.68,
+   "partien": 200,
+   "sekunden": 1281.6,
+   "halbzuege_mittel": 18.41,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      25,
+      14,
+      22,
+      27,
+      28,
+      33,
+      35,
+      29,
+      20,
+      15,
+      18,
+      7,
+      12,
+      6,
+      24,
+      8
+     ],
+     "sieger": 1,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      32,
+      25,
+      28,
+      20,
+      14,
+      15,
+      10,
+      11,
+      9,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      26,
+      21,
+      33,
+      32,
+      4,
+      5,
+      10,
+      11,
+      16,
+      17,
+      22,
+      23,
+      28,
+      29,
+      12,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      3,
+      7,
+      25,
+      21,
+      32,
+      33,
+      10,
+      14,
+      5,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 68.5,
+   "se": 2.53,
+   "partien": 200,
+   "sekunden": 85.5,
+   "halbzuege_mittel": 16.02,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      25,
+      26,
+      31,
+      32,
+      20,
+      15
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      26,
+      25,
+      2,
+      3,
+      7,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      25,
+      26,
+      4,
+      8,
+      3,
+      2,
+      14,
+      9,
+      13,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 49.5,
+   "se": 2.19,
+   "partien": 200,
+   "sekunden": 340.3,
+   "halbzuege_mittel": 18.09,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      30,
+      31,
+      2,
+      8,
+      3,
+      6,
+      7,
+      12,
+      33,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      25,
+      27,
+      21,
+      22,
+      10,
+      11,
+      33,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      11,
+      26,
+      3,
+      2,
+      14,
+      9,
+      13,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 46.5,
+   "se": 2.16,
+   "partien": 200,
+   "sekunden": 1278.8,
+   "halbzuege_mittel": 18.7,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      20,
+      15,
+      14,
+      3,
+      31,
+      10,
+      7,
+      11,
+      6,
+      9,
+      17,
+      2,
+      8,
+      25,
+      26,
+      13,
+      0
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      16,
+      15,
+      21,
+      20,
+      4,
+      5,
+      26,
+      25,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      2,
+      3,
+      33,
+      26,
+      31,
+      32,
+      21,
+      20,
+      14,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 76.0,
+   "se": 2.61,
+   "partien": 200,
+   "sekunden": 90.4,
+   "halbzuege_mittel": 16.26,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      20,
+      15,
+      8,
+      9,
+      32,
+      33,
+      27,
+      25,
+      3,
+      4,
+      30,
+      31,
+      26,
+      19
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      26,
+      25,
+      2,
+      3,
+      7,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      30,
+      31,
+      9,
+      10,
+      14,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 65.5,
+   "se": 2.63,
+   "partien": 200,
+   "sekunden": 344.2,
+   "halbzuege_mittel": 18.29,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      10,
+      15,
+      9,
+      11,
+      21,
+      20,
+      22,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      19,
+      9,
+      22,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 61.0,
+   "se": 2.42,
+   "partien": 200,
+   "sekunden": 1259.6,
+   "halbzuege_mittel": 18.37,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      13,
+      21,
+      10,
+      11,
+      15,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      16,
+      15,
+      21,
+      20,
+      4,
+      5,
+      26,
+      25,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      2,
+      3,
+      14,
+      9,
+      26,
+      25,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 82.0,
+   "se": 2.41,
+   "partien": 200,
+   "sekunden": 87.4,
+   "halbzuege_mittel": 16.37,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      3,
+      7,
+      2,
+      1,
+      13,
+      8,
+      20,
+      15,
+      32,
+      33,
+      27,
+      28,
+      22,
+      26,
+      31,
+      30,
+      25,
+      19,
+      24,
+      9,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      26,
+      25,
+      2,
+      3,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      11,
+      16,
+      8,
+      17,
+      26,
+      3,
+      2,
+      14,
+      9,
+      19,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 71.0,
+   "se": 2.48,
+   "partien": 200,
+   "sekunden": 354.0,
+   "halbzuege_mittel": 18.62,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      30,
+      31,
+      2,
+      6,
+      0,
+      1,
+      3,
+      7
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      3,
+      7,
+      2,
+      1,
+      13,
+      8,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      14,
+      9,
+      3,
+      2,
+      31,
+      26,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 64.5,
+   "se": 2.28,
+   "partien": 200,
+   "sekunden": 1266.6,
+   "halbzuege_mittel": 19.09,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      20,
+      15,
+      14,
+      8,
+      9,
+      31,
+      27,
+      32,
+      33,
+      22,
+      26,
+      3,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      16,
+      15,
+      21,
+      20,
+      4,
+      5,
+      26,
+      25,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      4,
+      5,
+      10,
+      8,
+      14,
+      9,
+      3,
+      2,
+      31,
+      26,
+      32,
+      33
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 80.5,
+   "se": 2.45,
+   "partien": 200,
+   "sekunden": 81.9,
+   "halbzuege_mittel": 16.2,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      7,
+      8,
+      3,
+      2,
+      18,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      20,
+      15,
+      32,
+      33,
+      27,
+      28,
+      22,
+      26,
+      31,
+      30,
+      25,
+      19,
+      24,
+      9,
+      23
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      26,
+      25,
+      2,
+      3,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 72.5,
+   "se": 2.5,
+   "partien": 200,
+   "sekunden": 335.0,
+   "halbzuege_mittel": 18.21,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      25,
+      20,
+      19,
+      14,
+      13,
+      30,
+      31,
+      2,
+      6,
+      0,
+      1,
+      3,
+      7
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      11,
+      21,
+      20,
+      15,
+      13,
+      31,
+      27,
+      22,
+      26,
+      14,
+      19,
+      2,
+      6,
+      7,
+      12,
+      8,
+      18,
+      17,
+      4,
+      1,
+      0,
+      24,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      21,
+      20,
+      15,
+      14,
+      26,
+      25,
+      30,
+      31,
+      9,
+      8,
+      5,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 1,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 66.0,
+   "se": 2.34,
+   "partien": 200,
+   "sekunden": 1247.4,
+   "halbzuege_mittel": 18.62,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      10,
+      26,
+      15,
+      11,
+      21,
+      19,
+      8,
+      14,
+      9,
+      12,
+      1,
+      7,
+      2,
+      6,
+      0,
+      22,
+      27,
+      28,
+      33,
+      17,
+      25,
+      20,
+      29
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      10,
+      16,
+      15,
+      21,
+      20,
+      4,
+      5,
+      26,
+      25,
+      9,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      10,
+      9,
+      19,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 44.5,
+   "se": 2.92,
+   "partien": 200,
+   "sekunden": 88.1,
+   "halbzuege_mittel": 15.81,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      5,
+      14,
+      9,
+      8,
+      30,
+      31,
+      10,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      27,
+      26,
+      20,
+      15,
+      32,
+      31,
+      33,
+      3,
+      9,
+      8
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      31,
+      30,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      3,
+      4,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 32.0,
+   "se": 2.8,
+   "partien": 200,
+   "sekunden": 357.8,
+   "halbzuege_mittel": 17.67,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      5,
+      14,
+      30,
+      31,
+      8,
+      9,
+      10,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      32,
+      30,
+      31,
+      25,
+      19,
+      21,
+      29,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      3,
+      4,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      22,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 2500,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 27.5,
+   "se": 2.5,
+   "partien": 200,
+   "sekunden": 1229.8,
+   "halbzuege_mittel": 18.23,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      20,
+      26,
+      25,
+      15,
+      14,
+      8,
+      9,
+      3,
+      4,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      33,
+      26,
+      32,
+      30,
+      35,
+      27,
+      31,
+      25,
+      29,
+      0,
+      19,
+      11,
+      28,
+      21
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      13,
+      26,
+      32,
+      9,
+      3,
+      4,
+      33,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      32,
+      20,
+      5,
+      33,
+      21,
+      26
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 62.0,
+   "se": 2.85,
+   "partien": 200,
+   "sekunden": 84.4,
+   "halbzuege_mittel": 16.13,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      25,
+      27,
+      15,
+      20,
+      3,
+      7,
+      11,
+      9,
+      4,
+      24,
+      13,
+      8,
+      2,
+      1,
+      19,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      31,
+      30,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      4,
+      3,
+      9,
+      5,
+      21,
+      16,
+      22,
+      20,
+      10,
+      11,
+      26,
+      25,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 48.0,
+   "se": 2.84,
+   "partien": 200,
+   "sekunden": 331.9,
+   "halbzuege_mittel": 18.35,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      27,
+      22,
+      20,
+      9,
+      15,
+      10,
+      11,
+      14,
+      26,
+      13,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      21,
+      33,
+      25,
+      20,
+      26,
+      31,
+      30,
+      4,
+      8,
+      28,
+      2,
+      29,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 5000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 43.0,
+   "se": 2.13,
+   "partien": 200,
+   "sekunden": 1236.5,
+   "halbzuege_mittel": 18.66,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      32,
+      25,
+      14,
+      21,
+      33,
+      10,
+      31,
+      30,
+      7,
+      20
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      26,
+      25,
+      30,
+      31,
+      4,
+      14,
+      8,
+      5,
+      10,
+      11,
+      16,
+      17,
+      22,
+      23,
+      28,
+      29,
+      7,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      21,
+      33,
+      25,
+      20,
+      26,
+      31,
+      30,
+      4,
+      8,
+      28,
+      2,
+      24,
+      9
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 77.5,
+   "se": 2.6,
+   "partien": 200,
+   "sekunden": 83.5,
+   "halbzuege_mittel": 15.94,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      20,
+      15,
+      32,
+      27,
+      33,
+      31,
+      26,
+      24,
+      3,
+      7,
+      13,
+      18,
+      12,
+      19,
+      8,
+      9,
+      4,
+      5,
+      11
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      31,
+      30,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      31,
+      30,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 65.0,
+   "se": 2.51,
+   "partien": 200,
+   "sekunden": 357.9,
+   "halbzuege_mittel": 17.94,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      27,
+      26,
+      8,
+      21,
+      32,
+      31,
+      25,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      32,
+      21,
+      33,
+      25,
+      26,
+      14,
+      20,
+      19,
+      8,
+      10,
+      13,
+      2,
+      28,
+      9,
+      29,
+      3,
+      31,
+      30
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 10000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 58.0,
+   "se": 2.22,
+   "partien": 200,
+   "sekunden": 1245.8,
+   "halbzuege_mittel": 18.35,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      20,
+      15,
+      14,
+      2,
+      9,
+      31,
+      27,
+      26,
+      22,
+      10,
+      11,
+      33,
+      32
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      20,
+      26,
+      21,
+      33,
+      32,
+      4,
+      15,
+      8,
+      5,
+      10,
+      11,
+      16,
+      17,
+      22,
+      23,
+      28,
+      29,
+      7,
+      34
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      33,
+      9,
+      31,
+      30,
+      25,
+      24,
+      19,
+      22,
+      32,
+      29,
+      35,
+      34,
+      28,
+      23,
+      17,
+      21,
+      16,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 79.5,
+   "se": 2.47,
+   "partien": 200,
+   "sekunden": 80.0,
+   "halbzuege_mittel": 15.84,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      10,
+      14,
+      20,
+      15,
+      32,
+      27,
+      33,
+      31,
+      26,
+      24,
+      13,
+      19,
+      3,
+      5,
+      11,
+      8,
+      2,
+      4,
+      9,
+      7,
+      1,
+      18,
+      6
+     ],
+     "sieger": 1,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      31,
+      30,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 70.0,
+   "se": 2.46,
+   "partien": 200,
+   "sekunden": 340.0,
+   "halbzuege_mittel": 18.19,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      27,
+      22,
+      20,
+      15,
+      14,
+      13,
+      8,
+      2,
+      26,
+      3,
+      9,
+      4,
+      10,
+      7,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 20000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 64.5,
+   "se": 2.28,
+   "partien": 200,
+   "sekunden": 1286.5,
+   "halbzuege_mittel": 18.77,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      20,
+      10,
+      11,
+      15,
+      14,
+      8,
+      9,
+      4,
+      3,
+      31,
+      30,
+      25,
+      27,
+      33,
+      32,
+      22,
+      26
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      13,
+      26,
+      32,
+      9,
+      3,
+      4,
+      33,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 32,
+   "sims_uct": 190,
+   "gegner": "stark",
+   "punkte": 79.5,
+   "se": 2.47,
+   "partien": 200,
+   "sekunden": 80.2,
+   "halbzuege_mittel": 16.09,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      31,
+      32,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      21,
+      25,
+      26,
+      10,
+      14,
+      3,
+      7,
+      13,
+      8,
+      2,
+      1,
+      20,
+      15,
+      32,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      10,
+      9,
+      26,
+      25,
+      31,
+      30,
+      7,
+      4
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 128,
+   "sims_uct": 630,
+   "gegner": "stark",
+   "punkte": 71.5,
+   "se": 2.49,
+   "partien": 200,
+   "sekunden": 332.2,
+   "halbzuege_mittel": 17.86,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      27,
+      26,
+      21,
+      20,
+      15,
+      14,
+      32,
+      31,
+      9,
+      8,
+      13,
+      3
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      27,
+      22,
+      20,
+      14,
+      15,
+      31,
+      26,
+      32,
+      33,
+      25,
+      10
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      9,
+      10,
+      5,
+      4,
+      26,
+      25,
+      11,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "marke": 30000,
+   "sims": 512,
+   "sims_uct": 2100,
+   "gegner": "stark",
+   "punkte": 67.0,
+   "se": 2.38,
+   "partien": 200,
+   "sekunden": 1249.8,
+   "halbzuege_mittel": 18.5,
+   "beispiele": [
+    {
+     "zuege": [
+      16,
+      34,
+      10,
+      21,
+      20,
+      15,
+      14,
+      9,
+      8,
+      3,
+      2,
+      31,
+      30,
+      25,
+      24,
+      19,
+      18,
+      13,
+      12,
+      7,
+      6,
+      28,
+      1
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      16,
+      34,
+      5,
+      21,
+      20,
+      8,
+      15,
+      31,
+      27,
+      22,
+      26,
+      32,
+      33,
+      10,
+      11
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      13,
+      26,
+      32,
+      9,
+      3,
+      4,
+      33,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": true
+    },
+    {
+     "zuege": [
+      27,
+      18,
+      15,
+      21,
+      20,
+      26,
+      25,
+      4,
+      8,
+      14,
+      9,
+      3,
+      2,
+      30,
+      31
+     ],
+     "sieger": 0,
+     "netz_ist_rot": false
+    }
+   ]
+  }
+ ]
+}
