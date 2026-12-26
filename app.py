@@ -59,6 +59,17 @@ Weiter unten: **Von Hand: eine Auswahl**, die Experimente **Was sieht die Suche?
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/gleiche-zeit-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Eine Baumsuche probiert Zugfolgen aus, bevor sie zieht. Die eine Art spielt dafür mit Zufallszügen zu Ende und zählt, wer gewinnt. Die andere fragt ein Netz, das aus Partien gegen sich selbst gelernt hat, welche Züge sich lohnen und wer vorn liegt. Das Netz lenkt die Suche, kostet aber bei jedem Versuch mehr Rechenzeit. Darum kommt es darauf an, womit man vergleicht: mit gleich vielen Versuchen für beide Seiten oder mit etwa gleich langer Rechenzeit. Diese Demo zeigt beides am Brettspiel Hex. Wie viel länger ein Versuch mit Netz dauert, hängt von Programm und Rechner ab.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/gleiche-zeit-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert AlphaZero an Hex", expanded=True):
     st.markdown(
         f"""
@@ -249,6 +260,26 @@ st.markdown("---")
 # --- Mathematik -----------------------------------------------------------------------------------------------------------------------------
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/gleiche-zeit-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind ein Brett mit den Regeln von Hex und eine Stellung, gesucht ist ein Zug. Beide Suchen bauen einen Baum, in dem jede Kante aus Stellung $s$ und Zug $a$ ihre Besuche $N(s,a)$ und ein mittleres Ergebnis $Q(s,a)$ trägt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $s$, $a$ | Stellung und Zug |
+| $N(s,a)$ | Zahl der Besuche der Kante |
+| $Q(s,a)$ | mittleres Ergebnis aus Sicht des Ziehenden: mit Netz von −1 bis +1, ohne Netz als Gewinnanteil von 0 bis 1 |
+| $P(s,a)$ | Zugbewertung des Netzes (Wahrscheinlichkeit über die freien Felder) |
+| $v(s)$ | Bewertung des Netzes für die Stellung |
+| $c$ | Gewicht der Erkundung |
+| $z$ | Ausgang der Partie aus Sicht des Ziehenden, $+1$ oder $-1$ |
+| $\pi$ | Besuchsanteile der Suche an der Wurzel |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/gleiche-zeit-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     cfg = D.abschnitt("abstimmung")["stark"]
     st.markdown(
         r"""
